@@ -1,3 +1,3 @@
 venv/
 __pycache__/
-*.pyc
+*.pychousing_price_model.pkl
